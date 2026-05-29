@@ -60,18 +60,18 @@ export default function HeroSection() {
                     </button>
                 </div>
 
-                <div className="grid grid-cols-3 gap-8 mt-20 pt-12 border-t border-gray-800">
+                <div className="grid grid-cols-3 gap-5 mt-20 pt-12 border-t border-gray-800">
                     <div
-                        className="text-center animate-fade-in-up"
+                        className="bg-white/5 py-20 border border-white/5 rounded-md text-center animate-fade-in-up"
                         style={{ animationDelay: '1s' }}
                     >
                         <p className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                            2
+                            3
                         </p>
                         <p className="text-gray-400">Produtos</p>
                     </div>
                     <div
-                        className="text-center animate-fade-in-up"
+                        className="bg-white/5 py-20 border border-white/5 rounded-md text-center animate-fade-in-up"
                         style={{ animationDelay: '1.2s' }}
                     >
                         <p className="text-3xl md:text-4xl font-bold text-cyan-400 mb-2">
@@ -80,7 +80,7 @@ export default function HeroSection() {
                         <p className="text-gray-400">Possibilities</p>
                     </div>
                     <div
-                        className="text-center animate-fade-in-up"
+                        className="bg-white/5 py-20 border border-white/5 rounded-md text-center animate-fade-in-up"
                         style={{ animationDelay: '1.4s' }}
                     >
                         <p className="text-3xl md:text-4xl font-bold text-purple-400 mb-2">

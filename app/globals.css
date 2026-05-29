@@ -49,9 +49,7 @@
             );
 
         background-size: 60px 60px;
-
         pointer-events: none;
-
         z-index: -1;
     }
 

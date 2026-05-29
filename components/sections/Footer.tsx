@@ -6,7 +6,8 @@ import Link from 'next/link'
 export default function Footer() {
     const productLinks = [
         { label: 'Central DOCS', href: '/' },
-        { label: 'Troca Fácil auto', href: '/sobre' },
+        { label: 'Fios de Encanto', href: '/#' },
+        { label: 'Troca Fácil auto', href: '/##' },
     ]
 
     return (
